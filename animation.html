@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Corner Loading Animation</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: red;
+      position: absolute;
+      animation: loadingCorners 4s infinite linear;
+    }
+
+    @keyframes loadingCorners {
+      0% {
+        transform: translate(0vw, 0vh) rotate(0deg);
+        background-color: red;
+      }
+      25% {
+        transform: translate(93vw, 0vh) rotate(0deg);
+        background-color: blue;
+      }
+      50% {
+        transform: translate(93vw, 80vh) rotate(0deg);
+        background-color: green;
+      }
+      75% {
+        transform: translate(0vw, 80vh) rotate(0deg);
+        background-color: orange;
+      }
+      100% {
+        transform: translate(0vw, 0vh) rotate(0deg);
+        background-color: red;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="box"></div>
+</body>
+</html>
